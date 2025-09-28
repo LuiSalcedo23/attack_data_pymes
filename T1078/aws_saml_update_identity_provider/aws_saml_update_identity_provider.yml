@@ -1,0 +1,16 @@
+author: Rod Soto
+id: cc9b2640-efc9-11eb-926b-550bf0943fbb
+date: '2021-01-26'
+description: This search provides detection of updates to SAML provider in AWS. Updates
+  to SAML provider need to be monitored closely as they may indicate possible perimeter
+  compromise of federated credentials, or backdoor access from another cloud provider
+  set by attacker.
+environment: attack_range
+directory: aws_saml_update_identity_provider
+mitre_technique:
+- T1078
+datasets:
+- name: aws_saml_update_identity_provider-json
+  path: /datasets/attack_techniques/T1078/aws_saml_update_identity_provider/aws_saml_update_identity_provider.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail

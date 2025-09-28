@@ -1,0 +1,19 @@
+author: Patrick Bareiss
+id: cc9b2611-efc9-11eb-926b-550bf0943fbb
+date: '2021-01-11'
+description: Dataset which contains cloudtrail logs and the creation of a kms key
+  with a policy that all people can use the key for encryption, which is common for
+  S3 ransomware attacks.
+environment: attack_range
+directory: aws_kms_key
+mitre_technique:
+- T1486
+datasets:
+- name: aws_cloudtrail_events-json
+  path: /datasets/attack_techniques/T1486/aws_kms_key/aws_cloudtrail_events.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail
+- name: asl_ocsf_cloudtrail-json
+  path: /datasets/attack_techniques/T1486/aws_kms_key/asl_ocsf_cloudtrail.json
+  sourcetype: aws:cloudtrail:lake
+  source: aws_asl

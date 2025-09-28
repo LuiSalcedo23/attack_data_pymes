@@ -1,0 +1,13 @@
+author: Teoderick Contreras
+id: 39bbc1a6-c607-11ec-ba6f-acde48001122
+date: '2022-04-27'
+description: Generated datasets for rm boot dir in attack range.
+environment: attack_range
+directory: rm_boot_dir
+mitre_technique:
+- T1485
+datasets:
+- name: sysmon_linux
+  path: /datasets/attack_techniques/T1485/rm_boot_dir/sysmon_linux.log
+  sourcetype: sysmon:linux
+  source: Syslog:Linux-Sysmon/Operational

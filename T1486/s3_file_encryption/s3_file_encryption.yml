@@ -1,0 +1,14 @@
+author: Patrick Bareiss
+id: cc9b2610-efc9-11eb-926b-550bf0943fbb
+date: '2021-01-11'
+description: Cloudtrail dataset with an s3 copy and encrypt operation. This is often
+  used in S3 ransomware attacks.
+environment: attack_range
+directory: s3_file_encryption
+mitre_technique:
+- T1486
+datasets:
+- name: aws_cloudtrail_events-json
+  path: /datasets/attack_techniques/T1486/s3_file_encryption/aws_cloudtrail_events.json
+  sourcetype: aws:cloudtrail
+  source: aws_cloudtrail

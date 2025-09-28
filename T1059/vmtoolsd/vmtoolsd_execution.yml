@@ -1,0 +1,13 @@
+author: Raven Tait, Splunk
+id: 45640c5f-9ef7-4d93-aa3e-2bc188d0be0a
+date: '2025-07-30'
+description: 'Sample of Sysmon events showing execution of commands on a host via VMWare Tools.'
+environment: custom
+directory: vmtoolsd_execution
+mitre_technique:
+- T1059
+datasets:
+- name: windows-sysmon
+  path: /datasets/attack_techniques/T1059/vmtoolsd/windows-sysmon.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

@@ -1,0 +1,13 @@
+author: Steven Dick
+id: 35cffd75-1e1c-4837-a886-94c4ebf79f62
+date: 2024-4-6
+description: Various Office 365 built-in and premium security feature alerts.
+environment: attack_range
+directory: o365_various_alerts
+mitre_technique:
+- T1566
+datasets:
+- name: o365_various_alerts
+  path: /datasets/attack_techniques/T1566/o365_various_alerts/o365_various_alerts.log
+  sourcetype: o365:management:activity
+  source: o365

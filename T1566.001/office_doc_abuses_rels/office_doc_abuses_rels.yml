@@ -1,0 +1,13 @@
+author: Teoderick Contreras, Splunk
+id: 8b93f6a5-ae09-451e-a52a-4f60754d2b53
+date: '2023-01-27'
+description: Generated datasets for office doc abuses rels in attack range.
+environment: attack_range
+directory: office_doc_abuses_rels
+mitre_technique:
+- T1566.001
+datasets:
+- name: sysmon
+  path: /datasets/attack_techniques/T1566.001/office_doc_abuses_rels/sysmon.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational

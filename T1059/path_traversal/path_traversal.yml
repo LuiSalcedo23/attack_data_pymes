@@ -1,0 +1,13 @@
+author: Teoderick Contreras
+id: f0fdb998-e01d-11ec-b3b2-acde48001122
+date: '2022-05-30'
+description: Generated datasets for path traversal in attack range.
+environment: attack_range
+directory: path_traversal
+mitre_technique:
+- T1059
+datasets:
+- name: sysmon
+  path: /datasets/attack_techniques/T1059/path_traversal/sysmon.log
+  sourcetype: XmlWinEventLog
+  source: XmlWinEventLog:Microsoft-Windows-Sysmon/Operational
